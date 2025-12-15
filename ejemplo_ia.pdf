@@ -1,0 +1,101 @@
+%PDF-1.4
+1 0 obj
+<<
+/Type /Catalog
+/Pages 2 0 R
+>>
+endobj
+2 0 obj
+<<
+/Type /Pages
+/Kids [3 0 R]
+/Count 1
+>>
+endobj
+3 0 obj
+<<
+/Type /Page
+/Parent 2 0 R
+/Resources <<
+/Font <<
+/F1 4 0 R
+>>
+>>
+/MediaBox [0 0 612 792]
+/Contents 5 0 R
+>>
+endobj
+4 0 obj
+<<
+/Type /Font
+/Subtype /Type1
+/BaseFont /Helvetica
+>>
+endobj
+5 0 obj
+<<
+/Length 1200
+>>
+stream
+BT
+/F1 16 Tf
+50 750 Td
+(Inteligencia Artificial: Conceptos Fundamentales) Tj
+0 -30 Td
+/F1 12 Tf
+(La Inteligencia Artificial \(IA\) es una rama de la ciencia de la computacion) Tj
+0 -20 Td
+(que se enfoca en crear sistemas capaces de realizar tareas que normalmente) Tj
+0 -20 Td
+(requieren inteligencia humana. Estos sistemas incluyen aprendizaje,) Tj
+0 -20 Td
+(razonamiento, resolucion de problemas y comprension del lenguaje.) Tj
+0 -30 Td
+(Tipos de Inteligencia Artificial:) Tj
+0 -25 Td
+(1. IA Debil: Sistemas disenados para tareas especificas, como asistentes) Tj
+0 -20 Td
+(   virtuales o sistemas de recomendacion.) Tj
+0 -25 Td
+(2. IA Fuerte: Sistemas con capacidades cognitivas similares a las humanas,) Tj
+0 -20 Td
+(   aun en desarrollo teorico.) Tj
+0 -30 Td
+(Aplicaciones de la IA:) Tj
+0 -25 Td
+(- Procesamiento de Lenguaje Natural: Permite a las maquinas entender) Tj
+0 -20 Td
+(  y generar texto humano.) Tj
+0 -25 Td
+(- Vision por Computadora: Analiza y comprende imagenes y videos.) Tj
+0 -25 Td
+(- Aprendizaje Automatico: Los sistemas mejoran su rendimiento con) Tj
+0 -20 Td
+(  la experiencia sin ser explicitamente programados.) Tj
+0 -30 Td
+(Impacto Social:) Tj
+0 -25 Td
+(La IA esta transformando industrias como la medicina, educacion,) Tj
+0 -20 Td
+(transporte y entretenimiento. Sin embargo, plantea desafios eticos) Tj
+0 -20 Td
+(relacionados con la privacidad, el empleo y la toma de decisiones.) Tj
+ET
+endstream
+endobj
+xref
+0 6
+0000000000 65535 f
+0000000009 00000 n
+0000000058 00000 n
+0000000115 00000 n
+0000000262 00000 n
+0000000341 00000 n
+trailer
+<<
+/Size 6
+/Root 1 0 R
+>>
+startxref
+1592
+%%EOF
